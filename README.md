@@ -58,13 +58,13 @@ The Power BI report consists of four interactive pages:
 ![Overview](screenshot/Overview.png)
 
 ### 2. Sales Analysis
-![Sales analysis](screenshot/Sales analysis.png)
+![Sales analysis](screenshot/Sales_analysis.png)
 
 ### 3. Revenue analysis
-![Revenue analysis](screenshot/Revenue analysis.png)
+![Revenue analysis](screenshot/Revenue_analysis.png)
 
 ### 4. Category analysis
-![Category analysis](screenshot/Category analysis.png)
+![Category analysis](screenshot/Category_analysis.png)
 ## Project Files
 
 - `1er projet PBI datacoach.pbix`: Power BI report containing the data model, DAX measures, and dashboards.
