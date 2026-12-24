@@ -55,7 +55,7 @@ The analysis covers:
 The Power BI report consists of four interactive pages:
 
 ### 1. Overview
-![Overview](Sales-Analysis-Power BI/screenshots/Overview.png)
+![Overview](Sales-Analysis-PowerBI/screenshots/Overview.png)
 
 ### 2. Sales Analysis
 ![Sales analysis](screenshots/02_Sales_analysis.png)
